@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secondary Amenorrhea — Clinical Reference</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+
+  :root {
+    --bg: #0d0f14;
+    --bg2: #13161e;
+    --bg3: #1a1e28;
+    --bg4: #222736;
+    --border: #2a3045;
+    --border2: #3a4560;
+    --text: #dce3f0;
+    --text2: #8a95b0;
+    --text3: #5a6480;
+    --accent: #5b9cf6;
+    --accent2: #3b7de0;
+    --green: #4ecb8a;
+    --yellow: #f5c842;
+    --orange: #f5924e;
+    --red: #f55f5f;
+    --purple: #b07ef5;
+    --teal: #4ecbcb;
+    --pink: #f57ec8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-icon {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, var(--pink), var(--purple));
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .header-title { font-size: 17px; font-weight: 600; }
+  .header-sub { font-size: 11px; color: var(--text2); font-family: 'IBM Plex Mono', monospace; margin-top: 1px; }
+  .header-badge {
+    margin-left: auto;
+    background: rgba(91,156,246,0.12);
+    border: 1px solid var(--accent2);
+    color: var(--accent);
+    font-size: 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    padding: 3px 10px;
+    border-radius: 20px;
+  }
+
+  /* ── Tabs ── */
+  .tab-bar {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    overflow-x: auto;
+    padding: 0 20px;
+    gap: 2px;
+    scrollbar-width: none;
+  }
+  .tab-bar::-webkit-scrollbar { display: none; }
+  .tab {
+    padding: 11px 18px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--text2);
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: all 0.2s;
+    letter-spacing: 0.02em;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  /* ── Layout ── */
+  .container { max-width: 920px; margin: 0 auto; padding: 24px 20px; }
+
+  .section { display: none; }
+  .section.active { display: block; }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .card-title {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text2);
+  }
+  .card-title .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── Alert boxes ── */
+  .alert {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    border-left: 3px solid;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .alert-red { background: rgba(245,95,95,0.08); border-color: var(--red); }
+  .alert-yellow { background: rgba(245,200,66,0.08); border-color: var(--yellow); }
+  .alert-green { background: rgba(78,203,138,0.08); border-color: var(--green); }
+  .alert-blue { background: rgba(91,156,246,0.08); border-color: var(--accent); }
+  .alert-purple { background: rgba(176,126,245,0.08); border-color: var(--purple); }
+  .alert-icon { font-size: 15px; flex-shrink: 0; margin-top: 1px; }
+
+  /* ── Tables ── */
+  .tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .tbl th {
+    background: var(--bg3);
+    color: var(--text2);
+    font-weight: 600;
+    text-align: left;
+    padding: 9px 12px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid var(--border);
+  }
+  .tbl td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .tbl tr:last-child td { border-bottom: none; }
+  .tbl tr:hover td { background: rgba(255,255,255,0.02); }
+
+  /* ── Accordion ── */
+  .acc-item { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; overflow: hidden; }
+  .acc-header {
+    padding: 13px 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--bg2);
+    transition: background 0.15s;
+  }
+  .acc-header:hover { background: var(--bg3); }
+  .acc-header-left { display: flex; align-items: center; gap: 10px; font-size: 13.5px; font-weight: 500; }
+  .acc-arrow { color: var(--text3); font-size: 11px; transition: transform 0.2s; flex-shrink: 0; }
+  .acc-item.open .acc-arrow { transform: rotate(90deg); }
+  .acc-body { display: none; padding: 14px 16px; background: var(--bg); border-top: 1px solid var(--border); }
+  .acc-item.open .acc-body { display: block; }
+
+  /* ── Tags / badges ── */
+  .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 600;
+  }
+  .tag-red { background: rgba(245,95,95,0.15); color: var(--red); }
+  .tag-yellow { background: rgba(245,200,66,0.15); color: var(--yellow); }
+  .tag-green { background: rgba(78,203,138,0.15); color: var(--green); }
+  .tag-blue { background: rgba(91,156,246,0.15); color: var(--accent); }
+  .tag-purple { background: rgba(176,126,245,0.15); color: var(--purple); }
+  .tag-teal { background: rgba(78,203,203,0.15); color: var(--teal); }
+  .tag-pink { background: rgba(245,126,200,0.15); color: var(--pink); }
+  .tag-orange { background: rgba(245,146,78,0.15); color: var(--orange); }
+
+  /* ── Grid ── */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media(max-width:600px){ .grid2 { grid-template-columns: 1fr; } }
+
+  /* ── List ── */
+  ul.clist { list-style: none; }
+  ul.clist li {
+    padding: 5px 0 5px 18px;
+    position: relative;
+    font-size: 13px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+  }
+  ul.clist li:last-child { border-bottom: none; }
+  ul.clist li::before { content: '›'; position: absolute; left: 0; color: var(--text3); }
+
+  /* ── Flow diagram ── */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow-step {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 12px 0;
+    position: relative;
+  }
+  .flow-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 44px;
+    bottom: -12px;
+    width: 2px;
+    background: var(--border2);
+  }
+  .flow-num {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: 'IBM Plex Mono', monospace;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+  }
+  .flow-content { flex: 1; padding-top: 5px; }
+  .flow-title { font-weight: 600; font-size: 13.5px; margin-bottom: 4px; }
+  .flow-body { font-size: 12.5px; color: var(--text2); }
+
+  /* ── Hormone result block ── */
+  .horm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap: 10px; margin-top: 10px; }
+  .horm-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .horm-name { font-size: 11px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+  .horm-val { font-size: 16px; font-weight: 700; font-family: 'IBM Plex Mono', monospace; }
+  .horm-ref { font-size: 10px; color: var(--text3); margin-top: 2px; }
+
+  /* ── Section header ── */
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .sec-head-icon { font-size: 20px; }
+  .sec-head-title { font-size: 18px; font-weight: 600; }
+  .sec-head-sub { font-size: 12px; color: var(--text2); margin-top: 2px; }
+
+  hr.divider { border: none; border-top: 1px solid var(--border); margin: 16px 0; }
+
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+
+  .small { font-size: 12px; color: var(--text2); }
+  .bold { font-weight: 600; }
+
+  /* ── Pearl box ── */
+  .pearl {
+    background: linear-gradient(135deg, rgba(176,126,245,0.07), rgba(91,156,246,0.07));
+    border: 1px solid rgba(176,126,245,0.25);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .pearl-head { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13px; margin-bottom: 6px; color: var(--purple); }
+  .pearl-body { font-size: 13px; color: var(--text); }
+
+  .pit {
+    background: rgba(245,95,95,0.06);
+    border: 1px solid rgba(245,95,95,0.2);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .pit-head { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13px; margin-bottom: 6px; color: var(--red); }
+  .pit-body { font-size: 13px; color: var(--text); }
+
+  .disclaimer {
+    background: rgba(245,200,66,0.06);
+    border: 1px solid rgba(245,200,66,0.2);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 11.5px;
+    color: var(--text2);
+    margin-top: 20px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-icon">⚕</div>
+  <div>
+    <div class="header-title">Secondary Amenorrhea</div>
+    <div class="header-sub">GP Clinical Reference · Gynecology Perspective</div>
+  </div>
+  <div class="header-badge">For Licensed Physicians</div>
+</div>
+
+<div class="tab-bar">
+  <div class="tab active" onclick="showTab('overview')">Overview</div>
+  <div class="tab" onclick="showTab('causes')">Causes & Frequency</div>
+  <div class="tab" onclick="showTab('workup')">Workup Algorithm</div>
+  <div class="tab" onclick="showTab('labs')">Labs & Interpretation</div>
+  <div class="tab" onclick="showTab('management')">Management</div>
+  <div class="tab" onclick="showTab('pearls')">Pit & Pearls</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: OVERVIEW -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-overview" class="section active">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">🔬</div>
+    <div>
+      <div class="sec-head-title">What Is Secondary Amenorrhea?</div>
+      <div class="sec-head-sub">Definition, prevalence, and when to start worrying</div>
+    </div>
+  </div>
+
+  <div class="alert alert-blue">
+    <div class="alert-icon">📌</div>
+    <div><span class="bold">Definition:</span> Absence of menstruation for <span class="bold">≥3 consecutive months</span> in a previously menstruating woman, or ≥6 months in women with irregular cycles. Always rule out <span class="bold">pregnancy first</span> — it's the most common cause.</div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-title"><div class="dot" style="background:var(--accent)"></div>Epidemiology</div>
+      <ul class="clist">
+        <li>Prevalence: ~3–5% of reproductive-age women (excluding pregnancy)</li>
+        <li>Most common in ages 18–40</li>
+        <li>Athletes, low BMI, and high-stress populations: up to 12–44%</li>
+        <li>~35% of cases = hypothalamic origin</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title"><div class="dot" style="background:var(--red)"></div>Never Miss These</div>
+      <ul class="clist">
+        <li>🤰 Pregnancy (always βhCG first)</li>
+        <li>⚠️ Pituitary tumor / prolactinoma</li>
+        <li>🔴 Premature ovarian insufficiency (POI) &lt;40y</li>
+        <li>🔴 Asherman syndrome post-D&C/uterine surgery</li>
+        <li>⚠️ Cushing's syndrome / adrenal pathology</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--yellow)"></div>Anatomic Framework — Think Top-Down</div>
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>Level</th>
+          <th>Organ / Axis</th>
+          <th>Key Conditions</th>
+          <th>Frequency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-blue">CNS</span></td>
+          <td>Hypothalamus → GnRH</td>
+          <td>Functional HH, stress, FHA, weight loss, exercise</td>
+          <td><span class="tag tag-blue">35%</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-purple">Pituitary</span></td>
+          <td>FSH, LH, Prolactin, TSH</td>
+          <td>Prolactinoma, hyperprolactinemia (any cause), Sheehan's</td>
+          <td><span class="tag tag-purple">20%</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-yellow">Ovary</span></td>
+          <td>Estradiol, Progesterone</td>
+          <td>PCOS, POI/premature menopause, ovarian failure</td>
+          <td><span class="tag tag-yellow">40%</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-teal">Uterus/Outflow</span></td>
+          <td>Endometrium, cervical os</td>
+          <td>Asherman syndrome, cervical stenosis</td>
+          <td><span class="tag tag-teal">5%</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-orange">Other Endocrine</span></td>
+          <td>Thyroid, Adrenal</td>
+          <td>Hypothyroidism, hyperthyroidism, CAH, Cushing's</td>
+          <td><span class="tag tag-orange">≤5%</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert alert-red">
+    <div class="alert-icon">🚨</div>
+    <div><span class="bold">Red Flag Symptoms:</span> Visual field defects, severe headache, galactorrhea (→ prolactinoma), hot flushes + night sweats in &lt;40y (→ POI), history of uterine instrumentation (→ Asherman's), rapid weight gain + striae (→ Cushing's). These warrant urgent referral or expedited workup.</div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: CAUSES -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-causes" class="section">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">📊</div>
+    <div>
+      <div class="sec-head-title">Causes & Relative Frequency</div>
+      <div class="sec-head-sub">Reproductive-age women (excluding pregnancy)</div>
+    </div>
+  </div>
+
+  <!-- PCOS -->
+  <div class="acc-item open">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-yellow">MOST COMMON</span>
+        <span>Polycystic Ovary Syndrome (PCOS)</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-yellow"><div class="alert-icon">📌</div><div>~30–40% of secondary amenorrhea cases. Diagnosis by Rotterdam criteria (2 of 3): oligo/anovulation, clinical/biochemical hyperandrogenism, polycystic ovaries on USS.</div></div>
+      <table class="tbl">
+        <tr><th>Feature</th><th>Detail</th></tr>
+        <tr><td>Hormonal pattern</td><td>LH:FSH ratio &gt;2, ↑androgens (testosterone, DHEAS), normal/low FSH, low-normal E2</td></tr>
+        <tr><td>Clinical clues</td><td>Acne, hirsutism, alopecia, obesity (50–80%), acanthosis nigricans</td></tr>
+        <tr><td>AMH</td><td>Often elevated (≥2–3× normal); useful diagnostic marker</td></tr>
+        <tr><td>Metabolic risk</td><td>Insulin resistance, dyslipidemia, T2DM, endometrial cancer risk (chronic anovulation → unopposed estrogen)</td></tr>
+        <tr><td>Key referral trigger</td><td>Desire for fertility, refractory to OCP, suspicion of non-classic CAH</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- FHA -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-blue">COMMON</span>
+        <span>Functional Hypothalamic Amenorrhea (FHA)</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-blue"><div class="alert-icon">📌</div><div>Diagnosis of exclusion. Caused by energy deficit relative to expenditure — classic triad: low body weight / eating disorder, excessive exercise, psychological stress.</div></div>
+      <table class="tbl">
+        <tr><th>Feature</th><th>Detail</th></tr>
+        <tr><td>Mechanism</td><td>↓ GnRH pulsatility → ↓ LH/FSH → ↓ E2 (hypogonadotropic hypogonadism)</td></tr>
+        <tr><td>Hormonal pattern</td><td>Low/low-normal LH, low FSH, low E2, normal prolactin, normal TSH</td></tr>
+        <tr><td>The female athlete triad</td><td>Energy deficiency + menstrual dysfunction + low bone density</td></tr>
+        <tr><td>Bone risk</td><td>↑ Osteoporosis/fracture risk — assess BMD if &gt;6–12 months amenorrhea</td></tr>
+        <tr><td>Management key</td><td>Address underlying cause (nutritional rehab, stress reduction, ↓ exercise intensity); may need psychological support / eating disorder treatment</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Hyperprolactinemia -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-purple">COMMON</span>
+        <span>Hyperprolactinemia / Prolactinoma</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-purple"><div class="alert-icon">📌</div><div>~20% of secondary amenorrhea. Elevated prolactin inhibits GnRH pulsatility → suppresses LH/FSH → anovulation. Always exclude drug causes first.</div></div>
+      <table class="tbl">
+        <tr><th>Feature</th><th>Detail</th></tr>
+        <tr><td>Clinical clues</td><td>Galactorrhea (30–80%), headache, visual field defects (bitemporal hemianopia)</td></tr>
+        <tr><td>Drug causes</td><td>Antipsychotics (haloperidol, risperidone), metoclopramide, domperidone, SSRIs, TCAs, methyldopa, verapamil, opioids, cimetidine</td></tr>
+        <tr><td>Other causes</td><td>Hypothyroidism (↑TRH stimulates prolactin), renal failure, macroprolactinemia</td></tr>
+        <tr><td>Prolactin level interpretation</td><td>&lt;100 ng/mL: likely drug-induced or stalk effect; &gt;200 ng/mL: likely prolactinoma; &gt;500: macroadenoma</td></tr>
+        <tr><td>Imaging</td><td>MRI pituitary if prolactin elevated after excluding drugs/hypothyroidism</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- POI -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-red">IMPORTANT</span>
+        <span>Premature Ovarian Insufficiency (POI)</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-red"><div class="alert-icon">🚨</div><div>Affects ~1% of women &lt;40 years. Defined as hypergonadotropic hypogonadism before age 40. Has significant implications for fertility, bone health, and cardiovascular risk. Always refer to OB-Gyn/endocrinology.</div></div>
+      <table class="tbl">
+        <tr><th>Feature</th><th>Detail</th></tr>
+        <tr><td>Hormonal pattern</td><td>↑ FSH &gt;25 IU/L (×2, ≥4 weeks apart), ↓ E2 &lt;50 pmol/L (hypogonadotropic-like symptoms but hypergonadotropic labs)</td></tr>
+        <tr><td>Symptoms</td><td>Hot flashes, night sweats, vaginal dryness — menopause symptoms in young woman</td></tr>
+        <tr><td>Causes</td><td>Idiopathic (most common), autoimmune (check TPO, adrenal antibodies), Turner mosaic, fragile X premutation, iatrogenic (chemo/radiation), galactosemia</td></tr>
+        <tr><td>Associated risks</td><td>Osteoporosis, cardiovascular disease, autoimmune disease (Addison's 3%)</td></tr>
+        <tr><td>Management</td><td>HRT until natural menopause age (~51) for bone/CV protection; fertility preservation referral urgently</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Thyroid -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-teal">DON'T MISS</span>
+        <span>Thyroid Disease</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Condition</th><th>Effect on Menstruation</th><th>Mechanism</th></tr>
+        <tr><td>Hypothyroidism</td><td>Amenorrhea or heavy irregular bleeding</td><td>↑ TRH → ↑ prolactin → suppresses GnRH; also direct HPO axis disruption</td></tr>
+        <tr><td>Hyperthyroidism</td><td>Oligomenorrhea, amenorrhea</td><td>↑ SHBG → ↓ free androgens/estrogens; altered GnRH pulsatility</td></tr>
+      </table>
+      <div class="alert alert-teal" style="margin-top:10px"><div class="alert-icon">💡</div><div>Hypothyroidism is easily treatable and can cause secondary amenorrhea <em>and</em> hyperprolactinemia simultaneously. Always check TSH early in the workup — a single test can explain two abnormalities.</div></div>
+    </div>
+  </div>
+
+  <!-- Asherman's -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-orange">OUTFLOW</span>
+        <span>Asherman Syndrome (Intrauterine Adhesions)</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-yellow"><div class="alert-icon">📌</div><div>Suspect in any woman with amenorrhea following uterine instrumentation — D&C (especially post-pregnancy), hysteroscopy, myomectomy, or endometritis (TB).</div></div>
+      <table class="tbl">
+        <tr><th>Feature</th><th>Detail</th></tr>
+        <tr><td>Key history</td><td>Prior D&C (especially post-miscarriage/postpartum), uterine surgery, pelvic TB, severe endometritis</td></tr>
+        <tr><td>Hormonal pattern</td><td>All normal (FSH, LH, E2, prolactin, TSH — all normal). Progesterone challenge test: no withdrawal bleed</td></tr>
+        <tr><td>Diagnosis</td><td>Hysterosalpingography (HSG) or saline infusion sonography (SIS); definitive by hysteroscopy</td></tr>
+        <tr><td>Management</td><td>Hysteroscopic adhesiolysis; post-op estrogen therapy to promote endometrial regeneration. Refer OB-Gyn.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- PCOS: Other endocrine -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left">
+        <span class="tag tag-orange">LESS COMMON</span>
+        <span>Other Endocrine Causes</span>
+      </div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Condition</th><th>Key Clues</th><th>Test</th></tr>
+        <tr><td>Non-classic CAH</td><td>Hirsutism, acne, clitoromegaly; can mimic PCOS</td><td>17-OH progesterone (morning, follicular phase)</td></tr>
+        <tr><td>Cushing's syndrome</td><td>Central obesity, moon face, buffalo hump, purple striae, hypertension, easy bruising</td><td>24h urinary cortisol, 1mg overnight dexamethasone suppression test</td></tr>
+        <tr><td>Androgen-secreting tumor</td><td>Rapid virilization, markedly elevated testosterone (&gt;200 ng/dL)</td><td>Total testosterone, DHEAS; pelvic/adrenal imaging</td></tr>
+        <tr><td>Sheehan's syndrome</td><td>H/o massive postpartum hemorrhage, failure to lactate, pan-hypopituitarism features</td><td>Full pituitary hormone panel, MRI pituitary</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: WORKUP ALGORITHM -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-workup" class="section">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">🗺️</div>
+    <div>
+      <div class="sec-head-title">Diagnostic Algorithm</div>
+      <div class="sec-head-sub">Step-by-step approach from GP perspective</div>
+    </div>
+  </div>
+
+  <div class="alert alert-red">
+    <div class="alert-icon">🤰</div>
+    <div><span class="bold">Step 0 — Always Rule Out Pregnancy First.</span> Urine/serum βhCG before any other workup. Even in women who report no sexual activity or who use contraception. <span class="bold">Non-negotiable.</span></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--accent)"></div>History Checklist</div>
+    <div class="grid2">
+      <div>
+        <div style="font-size:12px;color:var(--text2);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em">Menstrual / Reproductive</div>
+        <ul class="clist">
+          <li>Age of menarche, previous cycle pattern</li>
+          <li>Duration of amenorrhea</li>
+          <li>Any prior pregnancies, deliveries, miscarriages, abortions</li>
+          <li>Prior uterine procedures (D&C, ERPC, hysteroscopy)</li>
+          <li>Contraceptive history (OCP, Depo-Provera, IUD)</li>
+        </ul>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--text2);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em">Systemic / Lifestyle</div>
+        <ul class="clist">
+          <li>Weight change (↑ or ↓), eating habits, dieting</li>
+          <li>Exercise intensity and frequency</li>
+          <li>Psychological stress, anxiety, depression</li>
+          <li>Galactorrhea (spontaneous vs expressible)</li>
+          <li>Vasomotor symptoms (hot flashes, night sweats)</li>
+          <li>Acne, hirsutism, voice change, clitoromegaly</li>
+          <li>Headache, visual field changes</li>
+          <li>Cold/heat intolerance, fatigue, constipation</li>
+          <li>Current medications (see drug list)</li>
+          <li>Family history: POI, autoimmune, fragile X</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--green)"></div>Physical Examination</div>
+    <table class="tbl">
+      <tr><th>System</th><th>What to Look For</th><th>Suggests</th></tr>
+      <tr><td>General</td><td>BMI, body habitus, body fat distribution</td><td>Low BMI → FHA; central obesity → Cushing's/PCOS</td></tr>
+      <tr><td>Skin</td><td>Acne, hirsutism (Ferriman-Gallwey score), acanthosis nigricans, striae</td><td>PCOS; Cushing's (purple striae)</td></tr>
+      <tr><td>Thyroid</td><td>Goiter, texture</td><td>Thyroid disease</td></tr>
+      <tr><td>Breasts</td><td>Galactorrhea (milk expression)</td><td>Hyperprolactinemia</td></tr>
+      <tr><td>Eyes</td><td>Visual field testing (confrontation)</td><td>Pituitary macroadenoma</td></tr>
+      <tr><td>Abdomen</td><td>Adrenal mass, buffalo hump</td><td>Cushing's, androgen-secreting tumor</td></tr>
+      <tr><td>Pelvis</td><td>Uterus size, cervical os patency, signs of estrogen deficiency (vaginal atrophy)</td><td>Asherman's, outflow obstruction, POI</td></tr>
+      <tr><td>Clitoris</td><td>Clitoromegaly</td><td>Androgen excess — urgent evaluation</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--purple)"></div>Progesterone Challenge Test (PCT)</div>
+    <div class="alert alert-blue" style="margin-bottom:12px">
+      <div class="alert-icon">💊</div>
+      <div>Give <span class="bold">medroxyprogesterone acetate (MPA) 10 mg PO OD × 10 days</span> (or progesterone 200 mg OD × 10 days). Assess for withdrawal bleed within 2–7 days of completing course.</div>
+    </div>
+    <table class="tbl">
+      <tr><th>Result</th><th>Interpretation</th><th>Next Step</th></tr>
+      <tr>
+        <td><span class="tag tag-green">BLEED (+)</span></td>
+        <td>Adequate estrogen, patent outflow tract. Likely anovulation with estrogen present (PCOS, hyperprolactinemia, thyroid, mild FHA)</td>
+        <td>Check TSH, prolactin, androgens. USS pelvis.</td>
+      </tr>
+      <tr>
+        <td><span class="tag tag-red">NO BLEED (−)</span></td>
+        <td>Either: (a) outflow obstruction / Asherman's, or (b) insufficient endometrial stimulation (low E2)</td>
+        <td>→ Estrogen-Progesterone Challenge Test (E+P)</td>
+      </tr>
+    </table>
+    <hr class="divider">
+    <div style="font-size:13px; color:var(--text2); margin-bottom:8px">If PCT negative → <span class="bold" style="color:var(--text)">Estrogen + Progesterone Challenge:</span> E2 2mg PO OD × 21 days + MPA 10mg for last 10 days.</div>
+    <table class="tbl">
+      <tr><th>Result</th><th>Interpretation</th></tr>
+      <tr><td><span class="tag tag-green">BLEED (+)</span></td><td>Low estrogen state — check FSH/LH. If FSH ↑ → POI. If FSH ↓/normal → FHA or pituitary cause.</td></tr>
+      <tr><td><span class="tag tag-red">NO BLEED (−)</span></td><td>Outflow tract obstruction — Asherman syndrome or cervical stenosis. Refer OB-Gyn.</td></tr>
+    </table>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: LABS -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-labs" class="section">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">🧪</div>
+    <div>
+      <div class="sec-head-title">Laboratory Workup & Interpretation</div>
+      <div class="sec-head-sub">What to order, when, and how to interpret</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--green)"></div>First-Line Labs (Order in All Patients)</div>
+    <table class="tbl">
+      <thead><tr><th>Test</th><th>Timing</th><th>What You're Looking For</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">βhCG (urine or serum)</td><td>Anytime</td><td>Rule out pregnancy — ALWAYS first</td></tr>
+        <tr><td class="mono">TSH</td><td>Anytime</td><td>Thyroid dysfunction (hypo → ↑prolactin; hyper → anovulation)</td></tr>
+        <tr><td class="mono">Prolactin</td><td>Morning, fasting, non-stress</td><td>↑ → drug-induced, prolactinoma, hypothyroidism, stalk effect</td></tr>
+        <tr><td class="mono">FSH, LH</td><td>Day 2–5 of any bleeding, or anytime if amenorrheic</td><td>Pattern determines hypo vs normo vs hypergonadotropic</td></tr>
+        <tr><td class="mono">Estradiol (E2)</td><td>Day 2–5 or anytime</td><td>Low in POI and FHA; variable in PCOS</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--yellow)"></div>Hormone Pattern Recognition</div>
+    <table class="tbl">
+      <thead><tr><th>FSH</th><th>LH</th><th>E2</th><th>Prolactin</th><th>TSH</th><th>Diagnosis</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-red">↑↑ &gt;25</span></td>
+          <td><span class="tag tag-red">↑</span></td>
+          <td><span class="tag tag-red">↓</span></td>
+          <td>Normal</td><td>Normal</td>
+          <td><span class="tag tag-red">POI</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-blue">↓/N</span></td>
+          <td><span class="tag tag-blue">↓/N</span></td>
+          <td><span class="tag tag-blue">↓</span></td>
+          <td>Normal</td><td>Normal</td>
+          <td><span class="tag tag-blue">FHA / Hypogonadotropic HH</span></td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-yellow">N/↓</span></td>
+          <td><span class="tag tag-yellow">↑/N (LH:FSH &gt;2)</span></td>
+          <td>N/low-N</td>
+          <td>Normal</td><td>Normal</td>
+          <td><span class="tag tag-yellow">PCOS</span></td>
+        </tr>
+        <tr>
+          <td>N/↓</td>
+          <td>N/↓</td>
+          <td>N/↓</td>
+          <td><span class="tag tag-purple">↑</span></td>
+          <td>Normal</td>
+          <td><span class="tag tag-purple">Hyperprolactinemia</span></td>
+        </tr>
+        <tr>
+          <td>N</td><td>N</td><td>N</td>
+          <td>Normal</td>
+          <td><span class="tag tag-teal">↑ (hypothyroid)</span></td>
+          <td><span class="tag tag-teal">Hypothyroidism</span></td>
+        </tr>
+        <tr>
+          <td>N</td><td>N</td><td>N</td>
+          <td>Normal</td><td>Normal</td>
+          <td><span class="tag tag-orange">Asherman's / Outflow</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--purple)"></div>Second-Line Labs (Directed by Clinical Suspicion)</div>
+    <table class="tbl">
+      <thead><tr><th>Test</th><th>Order When</th><th>Interpretation</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">Testosterone (total + free)</td><td>Hirsutism, acne, PCOS suspicion</td><td>&gt;200 ng/dL → androgen-secreting tumor; mildly ↑ → PCOS/CAH</td></tr>
+        <tr><td class="mono">DHEAS</td><td>Androgen excess evaluation</td><td>Markedly ↑ → adrenal source (adrenal tumor/CAH)</td></tr>
+        <tr><td class="mono">17-OH Progesterone</td><td>PCOS-like picture, hirsutism</td><td>&gt;2 ng/mL → refer for ACTH stimulation to rule out NCCAH</td></tr>
+        <tr><td class="mono">AMH (Anti-Müllerian Hormone)</td><td>Evaluating ovarian reserve</td><td>Very low → POI; very high → PCOS</td></tr>
+        <tr><td class="mono">Pelvic Ultrasound (USS)</td><td>All patients after labs</td><td>PCO morphology (&gt;12 follicles/ovary or ovarian vol &gt;10cc), uterine pathology, ovarian masses</td></tr>
+        <tr><td class="mono">MRI Pituitary</td><td>Prolactin elevated (unexplained), visual symptoms, pan-hypopituitarism</td><td>Microadenoma vs macroadenoma; stalk compression</td></tr>
+        <tr><td class="mono">Karyotype</td><td>POI in young women</td><td>Turner syndrome (45X), mosaics</td></tr>
+        <tr><td class="mono">Fragile X (FMR1 premutation)</td><td>POI, family history</td><td>FMR1 premutation → POI in 20% of carriers</td></tr>
+        <tr><td class="mono">Adrenal antibodies, TPO antibodies</td><td>POI (autoimmune screen)</td><td>Rule out autoimmune polyglandular syndrome</td></tr>
+        <tr><td class="mono">Cortisol / Dexamethasone suppression</td><td>Cushing's suspicion (obesity, striae, hypertension)</td><td>Failure to suppress → Cushing's syndrome</td></tr>
+        <tr><td class="mono">DEXA scan</td><td>FHA &gt;6–12 months, POI</td><td>Bone mineral density baseline</td></tr>
+        <tr><td class="mono">Fasting glucose, insulin, lipids</td><td>PCOS</td><td>Metabolic screening — insulin resistance</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert alert-yellow">
+    <div class="alert-icon">⚠️</div>
+    <div><span class="bold">Prolactin Collection Tips:</span> Collect morning sample, fasting, after 20–30 min rest. Avoid breast stimulation, stress, and vigorous exercise before collection. A mildly elevated prolactin (25–50 ng/mL) should be <span class="bold">repeated</span> before imaging — stress and macroprolactin can falsely elevate it. If persistently elevated, check TSH first before ordering MRI.</div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: MANAGEMENT -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-management" class="section">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">💊</div>
+    <div>
+      <div class="sec-head-title">Management by Etiology</div>
+      <div class="sec-head-sub">GP-level treatment + when to refer</div>
+    </div>
+  </div>
+
+  <!-- PCOS -->
+  <div class="acc-item open">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left"><span class="tag tag-yellow">PCOS</span><span style="margin-left:6px">Management</span></div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Goal</th><th>Option</th><th>Notes</th></tr>
+        <tr><td>Cycle regulation (no fertility desire)</td><td>Combined OCP (estrogen-progestin)</td><td>Regulates cycle, ↓ androgens, endometrial protection. First-line.</td></tr>
+        <tr><td>Cycle regulation alternative</td><td>Cyclic progestins (MPA 10mg × 10–14 days q1–3 months)</td><td>Prevents endometrial hyperplasia from chronic anovulation</td></tr>
+        <tr><td>Hirsutism / acne</td><td>OCP + spironolactone 50–100mg/day</td><td>Spironolactone = anti-androgen; avoid in pregnancy</td></tr>
+        <tr><td>Metabolic / insulin resistance</td><td>Metformin 500–1500 mg/day</td><td>Consider in obese PCOS with IR; helps ovulation restoration</td></tr>
+        <tr><td>Lifestyle</td><td>Weight loss (5–10% body weight)</td><td>Can restore ovulation in overweight PCOS — most effective intervention</td></tr>
+        <tr><td>Fertility desire</td><td>Refer OB-Gyn / Reproductive Endocrinology</td><td>Letrozole (preferred) or clomiphene for ovulation induction</td></tr>
+      </table>
+      <div class="alert alert-red" style="margin-top:12px"><div class="alert-icon">🚨</div><div><span class="bold">Endometrial protection is mandatory</span> in amenorrheic PCOS. Chronic anovulation = chronic unopposed estrogen → risk of endometrial hyperplasia/carcinoma. Induce withdrawal bleed at minimum every 3 months.</div></div>
+    </div>
+  </div>
+
+  <!-- FHA -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left"><span class="tag tag-blue">FHA</span><span style="margin-left:6px">Management</span></div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Intervention</th><th>Detail</th></tr>
+        <tr><td>Primary: Address underlying cause</td><td>Nutritional rehabilitation, ↓ exercise load, treat eating disorder, psychological therapy (CBT)</td></tr>
+        <tr><td>Bone protection</td><td>Calcium 1000–1500 mg/day + Vitamin D 1500–2000 IU/day</td></tr>
+        <tr><td>HRT / OCP for bone</td><td>Low-dose estrogen (transdermal preferred) + cyclic progestin if amenorrhea &gt;6–12 months. <span style="color:var(--yellow)">Note: OCP may mask recovery of HPO axis.</span></td></tr>
+        <tr><td>DEXA scan</td><td>Baseline if amenorrhea &gt;6 months; repeat every 1–2 years</td></tr>
+        <tr><td>Fertility</td><td>Refer RE — pulsatile GnRH or gonadotropin therapy; OCP will NOT restore fertility</td></tr>
+      </table>
+      <div class="alert alert-yellow" style="margin-top:10px"><div class="alert-icon">⚠️</div><div>Many women with FHA spontaneously resume menses with lifestyle modification alone. Set realistic expectations: <span class="bold">recovery can take months to years</span>, especially post-eating disorder. Multidisciplinary care (dietitian, psychologist, physician) is ideal.</div></div>
+    </div>
+  </div>
+
+  <!-- Hyperprolactinemia -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left"><span class="tag tag-purple">Hyperprolactinemia</span><span style="margin-left:6px">Management</span></div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Situation</th><th>Action</th></tr>
+        <tr><td>Drug-induced (e.g., antipsychotic)</td><td>Consult prescribing physician about switching to prolactin-sparing agent (e.g., quetiapine, aripiprazole, olanzapine). Do NOT stop antipsychotic without psychiatric input.</td></tr>
+        <tr><td>Hypothyroidism as cause</td><td>Treat hypothyroidism with levothyroxine → prolactin normalizes</td></tr>
+        <tr><td>Microprolactinoma (no mass effect)</td><td><span class="bold">Dopamine agonist: Cabergoline 0.5–2 mg/week</span> (first-line, better tolerated than bromocriptine). Refer endocrinology / OB-Gyn.</td></tr>
+        <tr><td>Macroprolactinoma / visual symptoms</td><td>Urgent referral endocrinology + ophthalmology. DA agonist; surgery if no response.</td></tr>
+        <tr><td>Fertility desire</td><td>Cabergoline → restores ovulation in ~85%. Continue with pregnancy precaution (stop when pregnant for microadenoma).</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- POI -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left"><span class="tag tag-red">POI</span><span style="margin-left:6px">Management</span></div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <div class="alert alert-red"><div class="alert-icon">🚨</div><div>POI has major long-term consequences. The most important intervention is <span class="bold">hormone replacement therapy (HRT)</span> continued until the natural age of menopause (~51 years). OCP is an alternative but does not provide physiological E2 levels.</div></div>
+      <table class="tbl">
+        <tr><th>Intervention</th><th>Detail</th></tr>
+        <tr><td>HRT (estrogen + progestin)</td><td>Estradiol 2mg/day oral or 50–100mcg/day transdermal patch + cyclic MPA or micronized progesterone. Reduces CV risk, osteoporosis, urogenital atrophy, and mood symptoms.</td></tr>
+        <tr><td>Bone health</td><td>Ca + Vit D; DEXA at diagnosis and every 2–5 years</td></tr>
+        <tr><td>Fertility</td><td>Spontaneous conception: ~5–10% possible. Main option: egg donation IVF. Refer RE urgently.</td></tr>
+        <tr><td>Autoimmune screen</td><td>TPO antibodies, adrenal antibodies (anti-21-hydroxylase), fasting glucose</td></tr>
+        <tr><td>Psychological support</td><td>Grief counseling for fertility loss; risk of anxiety/depression is high</td></tr>
+        <tr><td>Genetic testing</td><td>Karyotype, FMR1 premutation. Counsel family (sisters, daughters) about risk.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Thyroid / Other -->
+  <div class="acc-item">
+    <div class="acc-header" onclick="toggleAcc(this)">
+      <div class="acc-header-left"><span class="tag tag-teal">Thyroid / Other Endocrine</span><span style="margin-left:6px">Management</span></div>
+      <span class="acc-arrow">›</span>
+    </div>
+    <div class="acc-body">
+      <table class="tbl">
+        <tr><th>Condition</th><th>Management</th><th>Expected Outcome</th></tr>
+        <tr><td>Hypothyroidism</td><td>Levothyroxine — titrate to normal TSH</td><td>Menstrual cycles typically resume within 3–6 months of euthyroid state</td></tr>
+        <tr><td>Hyperthyroidism</td><td>Refer to endocrinology; antithyroid drugs (PTU/methimazole) or RAI</td><td>Cycle restoration with normalization of thyroid function</td></tr>
+        <tr><td>NCCAH</td><td>Low-dose hydrocortisone (or dexamethasone). Refer endocrinology.</td><td>Cycle restoration; fertility preserved</td></tr>
+        <tr><td>Cushing's syndrome</td><td>Urgent endocrinology referral; imaging (MRI pituitary, CT adrenal), surgical management</td><td>Depends on cause; adrenalectomy or trans-sphenoidal surgery</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+    <div class="card-title"><div class="dot" style="background:var(--red)"></div>When to Refer (GP Threshold)</div>
+    <table class="tbl">
+      <thead><tr><th>Refer When</th><th>Urgency</th></tr></thead>
+      <tbody>
+        <tr><td>POI (FSH &gt;25 in woman &lt;40)</td><td><span class="tag tag-red">Urgent</span> — fertility preservation</td></tr>
+        <tr><td>Prolactin &gt;100–200 ng/mL or visual symptoms</td><td><span class="tag tag-red">Urgent</span> — pituitary imaging + endocrinology</td></tr>
+        <tr><td>Suspicion of androgen-secreting tumor (rapid virilization, T &gt;200)</td><td><span class="tag tag-red">Urgent</span></td></tr>
+        <tr><td>Suspected Asherman syndrome (post-procedure, no bleed on E+P challenge)</td><td><span class="tag tag-orange">Soon</span> — OB-Gyn/hysteroscopy</td></tr>
+        <tr><td>PCOS with fertility desire</td><td><span class="tag tag-yellow">Elective</span> — RE referral</td></tr>
+        <tr><td>Persistent amenorrhea &gt;6 months despite treatment</td><td><span class="tag tag-yellow">Elective</span></td></tr>
+        <tr><td>Suspected Cushing's / CAH</td><td><span class="tag tag-orange">Soon</span> — endocrinology</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--  TAB: PEARLS -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<div id="tab-pearls" class="section">
+<div class="container">
+
+  <div class="sec-head">
+    <div class="sec-head-icon">💎</div>
+    <div>
+      <div class="sec-head-title">Pearls & Pitfalls</div>
+      <div class="sec-head-sub">Gynecologist-to-GP practical wisdom</div>
+    </div>
+  </div>
+
+  <div style="margin-bottom:6px; font-size:12px; color:var(--text2); text-transform:uppercase; letter-spacing:.08em">💎 Clinical Pearls</div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 Always βhCG First — No Exceptions</div>
+    <div class="pearl-body">Ectopic pregnancy, heterotopic pregnancy, and early intrauterine pregnancy can all present as "missed period." A young woman in denial of pregnancy is not rare. Never skip this step regardless of history.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 TSH + Prolactin Together — One Test Can Explain Two Abnormalities</div>
+    <div class="pearl-body">Hypothyroidism causes both amenorrhea AND hyperprolactinemia. If you find elevated prolactin, always check TSH before ordering MRI pituitary — treating hypothyroidism alone can normalize prolactin and restore cycles.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 "Low FSH + Low LH + Low E2" → Think FHA, Not POI</div>
+    <div class="pearl-body">In POI, FSH and LH are <em>high</em> (hypergonadotropic). In FHA and pituitary causes, FSH/LH are <em>low or normal</em> (hypogonadotropic). This single distinction has completely different management implications.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 PCOS: Protect the Endometrium</div>
+    <div class="pearl-body">Chronically anovulatory PCOS women have continuous unopposed estrogen stimulation of the endometrium. If cycles are absent &gt;3 months, induce a withdrawal bleed with progestins — this is cancer prevention, not just cycle regulation.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 POI ≠ Menopause — Treat It Differently</div>
+    <div class="pearl-body">POI patients need HRT until age ~51 just to replace what their body should be producing naturally. This is NOT the same as postmenopausal HRT risk discussions. The benefit-risk ratio is clearly positive in POI patients below natural menopause age.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 The "Depo-Provera Lag"</div>
+    <div class="pearl-body">After stopping Depo-Provera (DMPA), amenorrhea and anovulation can persist for <span class="bold">12–18 months</span> on average (up to 24 months). This is NOT pathological if the patient is post-Depo and otherwise has a normal workup. Reassure, but if &gt;18 months without return of cycles — investigate.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 Post-pill Amenorrhea</div>
+    <div class="pearl-body">Cycles typically resume within 1–3 months after stopping OCP. If amenorrhea persists &gt;3 months post-pill, investigate — the pill likely unmasked an underlying condition (PCOS, hyperprolactinemia). It does not <em>cause</em> prolonged amenorrhea.</div>
+  </div>
+
+  <div class="pearl">
+    <div class="pearl-head">💎 Mild Prolactin Elevation (25–80 ng/mL): Repeat Before Acting</div>
+    <div class="pearl-body">Stress, exercise, breast stimulation, sexual activity, full stomach, or recent venipuncture can all transiently elevate prolactin. Repeat the test under ideal conditions (fasting, morning, 30 min rest) before ordering MRI. Also check for macroprolactin (big-big prolactin) with PEG precipitation test — macroprolactinemia is a benign, common cause of mildly elevated values.</div>
+  </div>
+
+  <hr class="divider">
+  <div style="margin-bottom:6px; font-size:12px; color:var(--text2); text-transform:uppercase; letter-spacing:.08em">⚠️ Clinical Pitfalls</div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Missing Asherman's Because "All Labs Are Normal"</div>
+    <div class="pit-body">Asherman syndrome is a structural, not hormonal, problem. FSH, LH, E2, prolactin, TSH — everything is normal. The only clue is history of uterine instrumentation + no withdrawal bleed despite E+P challenge. Don't stop at "labs are normal."</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Diagnosing PCOS Without Excluding Other Causes</div>
+    <div class="pit-body">PCOS is a diagnosis of exclusion. Non-classic CAH (17-OHP), hypothyroidism, hyperprolactinemia, and androgen-secreting tumors can all look like PCOS clinically. A woman with "PCOS" who has rapidly progressive hirsutism or very high testosterone needs urgent evaluation for tumor.</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Starting OCP in FHA to "Treat" the Amenorrhea</div>
+    <div class="pit-body">OCP will give regular withdrawal bleeds and mask the problem, but does NOT restore ovulation, bone health (transdermal E2 is better for bone in this population), or HPO axis function. Worse — it gives false reassurance that the patient is "better." Address the root cause first.</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Not Telling a POI Patient About HRT Until Menopause Age</div>
+    <div class="pit-body">Some GPs withhold HRT from POI patients citing "breast cancer risk." This is a critical error. POI patients are estrogen-deficient below their natural menopause age — the cardiac, bone, cognitive, and urogenital risks of untreated hypoestrogenaemia far outweigh HRT risks in this age group. Use the standard premature menopause HRT guidelines.</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Ignoring the Female Athlete Triad</div>
+    <div class="pit-body">An amenorrheic young woman who exercises intensely is not simply "very fit." She may have stress fractures (low bone mass), bradycardia, electrolyte abnormalities, and disordered eating. A thorough history of energy availability and eating patterns is essential — these patients need multidisciplinary care.</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Forgetting About Pregnancy in Breastfeeding Women</div>
+    <div class="pit-body">Lactational amenorrhea is protective but NOT reliable contraception beyond 6 months or when breastfeeding frequency decreases. Ovulation can precede the first postpartum period — a woman can conceive before her cycles return. βhCG first, always.</div>
+  </div>
+
+  <div class="pit">
+    <div class="pit-head">⚠️ Not Screening for Osteoporosis in Young Amenorrheic Women</div>
+    <div class="pit-body">Both FHA and POI cause significant bone loss — sometimes within months of onset. Women aged 20–35 can have the bone density of a 60-year-old after prolonged amenorrhea. Order DEXA if amenorrhea has persisted &gt;6 months. This is often overlooked in young patients who "look healthy."</div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="card">
+    <div class="card-title"><div class="dot" style="background:var(--accent)"></div>GP Summary: The 3-Question Framework</div>
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-num" style="background:rgba(245,95,95,0.15); color:var(--red);">1</div>
+        <div class="flow-content">
+          <div class="flow-title">Is she pregnant?</div>
+          <div class="flow-body">βhCG first. Always. No exceptions. Even in postpartum, breastfeeding, or "impossible" history.</div>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num" style="background:rgba(91,156,246,0.15); color:var(--accent);">2</div>
+        <div class="flow-content">
+          <div class="flow-title">What level is the problem? (Hypothalamic / Pituitary / Ovarian / Outflow?)</div>
+          <div class="flow-body">FSH + LH pattern + E2 + Prolactin + TSH + Progesterone challenge → assign to anatomical level. This determines everything downstream.</div>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num" style="background:rgba(78,203,138,0.15); color:var(--green);">3</div>
+        <div class="flow-content">
+          <div class="flow-title">What does she need? (Cycle regulation / Fertility / Bone protection / Tumor exclusion?)</div>
+          <div class="flow-body">Management goal-directed: endometrial protection (PCOS), HRT (POI), DA agonist (prolactinoma), lifestyle (FHA), levothyroxine (thyroid), or referral (Asherman's, Cushing's, tumor).</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    For Licensed Physicians Only · This tool is a clinical reference aid, not a substitute for clinical judgment, specialist consultation, or current local/national guidelines.
+  </div>
+
+</div>
+</div>
+
+<script>
+function showTab(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+
+function toggleAcc(header) {
+  const item = header.closest('.acc-item');
+  item.classList.toggle('open');
+}
+</script>
+</body>
+</html>
